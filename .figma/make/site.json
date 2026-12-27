@@ -1,1 +1,11 @@
-{}
+{
+  "title": "Ilan Motors",
+  "description": "Create and explore a polished website experience with an intuitive interface designed to help users find the information and tools they need.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
