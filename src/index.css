@@ -1,13 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 
 @theme {
   --font-sans: 'DM Sans', sans-serif;
-  --font-editorial: 'Playfair Display', Georgia, serif;
-  --color-paper: #f7f5ee;
-  --color-pine: #222d24;
-  --color-rust: #a34229;
-  --color-line: #dcd9cf;
+  --font-display: 'Barlow Condensed', Impact, sans-serif;
+  --color-paper: #f5f4f0;
+  --color-ink: #171818;
+  --color-signal: #ff6949;
+  --color-stamp: #a82d1c;
+  --color-line: #deddd6;
 }
 
 @layer base {
@@ -19,7 +20,7 @@
 
   body {
     background: var(--color-paper);
-    color: var(--color-pine);
+    color: var(--color-ink);
   }
 
   button {
